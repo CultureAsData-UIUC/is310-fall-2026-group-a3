@@ -46,6 +46,7 @@ FRAMES = {"opportunity_funding", "pragmatic_career", "loyalty_betrayal", "politi
 ITEM_TYPES = {"article", "interview", "statement", "profile"}
 IDENTITIES = {"birthplace", "citizenship", "residence", "training_base", "federation", "heritage"}
 YES_NO = {"yes", "no"}
+REVIEWERS = {"Joy"}
 REQUIRED = ["item_id", "player_id", "player", "from_nation", "to_nation", "outlet", "outlet_country", "url",
             "access_date", "item_type", "language", "snapshot_sha256", "evidence_note",
             "frame_primary", "money_mentioned", "player_voice"]
@@ -71,6 +72,9 @@ def check(rows, players):
     ids = Counter(r["item_id"] for r in rows)
     urls = Counter(r["url"].strip().rstrip("/").lower() for r in rows)
     for r in rows:
+        # DictReader puts spill-over values under None when a row has an unquoted comma
+        if None in r:
+            bad(r, "csv_shape", f"row has {len(r[None])} extra field(s), probably an unquoted comma")
         if not re.fullmatch(r"TEN\d{3}", r["item_id"]):
             bad(r, "id_format", f"item_id '{r['item_id']}' is not TEN + 3 digits")
         if ids[r["item_id"]] > 1:
@@ -134,6 +138,8 @@ def check(rows, players):
 
         if not r["reviewed_by"].strip():
             bad(r, "review", "not reviewed yet")
+        elif r["reviewed_by"].strip() not in REVIEWERS:
+            bad(r, "review", f"reviewed_by '{r['reviewed_by']}' is not a known reviewer")
     return problems
 
 
