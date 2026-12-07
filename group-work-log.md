@@ -7,6 +7,7 @@ This log records dated project work and group meetings. The entries below draw o
 ## Division of labor
 
 - **Mason Le:** Soccer development and athlete mobility. Project planning, organization of the individual soccer dataset, passage-based coding revisions, and preparation of the roster audit and soccer presentation example.
+- **Joy Sengupta:** Tennis players who change national representation. Designed the tennis strand, reviewed and approved its coding and directed the fixes. Claude Code did most of the building, which is logged in the strand's `ai-chat-log.md`.
 - **Group follow-up:** Each member should add their project responsibilities, shared tasks, and contributions to this summary and the relevant dated entries.
 
 ## 2026-09-15
@@ -45,6 +46,25 @@ This log records dated project work and group meetings. The entries below draw o
 
 - **Mason:** Develop the individual soccer dataset and distinguish the different pathways described in the source material.
 
+## 2026-10-28
+
+### What We Worked On
+
+- Built the tennis representation-change strand for Milestone 2: 10 players, 75 media items in Russian, Kazakh and English, plus a preview audit of the Sackmann match data.
+
+### Decisions
+
+- One row is one media item. Rublev and Sabalenka stay in as neutral-status cases, next to the players who changed federations.
+- Added the `national_claiming` and `multiple_identity` frames after a full read of the items. Cut 2 duplicate items.
+
+### Contributions
+
+- **Joy:** Designed the tennis strand and opened [Pull request #3](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/pull/3). Claude Code wrote most of the scripts, the first-pass coding and the draft docs. All of that is logged in `Milestone 2/joy_tennis_nationality/ai-chat-log.md`.
+
+### Next Steps
+
+- **Joy:** Review all 75 classifications and check the references.
+
 ## 2026-11-01
 
 ### What We Worked On
@@ -57,11 +77,13 @@ This log records dated project work and group meetings. The entries below draw o
 
 ### Contributions
 
+- **Joy:** Reviewed and approved the 75 tennis classifications and recorded it in `reviewed_by`. Claude Code checked the 3 references against publisher records, fixed a wrong summary of Jansen and revised the reflection's Use of AI section at my direction.
 - **Mason:** Merged Joy’s Milestone 2 pull request. [Pull request #3](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/pull/3) · [Merge commit](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/commit/333f2fbd72d3300b176e1bd049288eac97d5aff0)
 
 ### Next Steps
 
 - **Mason:** Continue organizing the individual soccer work.
+- **Joy:** Wait for instructor feedback on the tennis strand.
 
 ## 2026-11-18
 
@@ -100,6 +122,24 @@ This log records dated project work and group meetings. The entries below draw o
 
 - **Mason:** Rehearse the Aaronson example and GitHub walkthrough, review the evidence and essay, and coordinate adding the soccer folder to the final group submission.
 - **Group:** Confirm the principles and demo roles, add dated contributions from the remaining members, and verify this log together.
+
+## 2026-12-07
+
+### What We Worked On
+
+- Responded to the Milestone 2 instructor feedback on the tennis strand (PR #4).
+
+### Decisions
+
+- Fixed 44 rows in the tennis CSVs, where an unquoted comma pushed note text into `reviewed_by`. Added validator checks for rows with extra fields and for unknown reviewer names, then reran the reports.
+
+### Contributions
+
+- **Joy:** Asked for the fix and approved it. Claude Code made the changes. [Pull request #7](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/pull/7)
+
+### Next Steps
+
+- **Joy:** Present the tennis example on Dec 8. For the final project, separate citizenship, federation and neutral status, document where each country code comes from, and rewrite the essay in my own words.
 
 ## Template for additional sessions
 
