@@ -50,7 +50,7 @@ This log records dated project work and group meetings. The entries below draw o
 
 ### What We Worked On
 
-- Built the tennis representation-change strand for Milestone 2: 10 players, 75 media items in Russian, Kazakh and English, plus a preview audit of the Sackmann match data.
+- Built the tennis representation-change strand for Milestone 2: 10 players, 75 media items (48 in English, 25 in Russian, 1 in French and 1 in Italian), plus a preview audit of the Sackmann match data.
 
 ### Decisions
 
