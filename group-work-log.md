@@ -187,6 +187,7 @@ This log records dated project work and group meetings. The entries below draw o
 ### Contributions
 
 - **Drew's strand:** the November records underpin the final custom dataset; AI-assisted code, calculations, roster extraction, figures, and essay draft are documented in the [final project folder](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/README.md). Drew verified all 14 roster records, successfully reran the Python analysis and Jupyter notebook, and committed his individual Milestone 4 work separately.
+- **Joy's strand:** Added the final tennis folder with the Milestone 4 additions (representation events, code crosswalk, full Sackmann audit, notebook and charts) and linked it from the READMEs. Claude Code built these and logged it in the strand's `ai-chat-log.md`. Joy's review of the new files and the final essay are still to come. Folds in [pull request #7](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/pull/7).
 - **Shared documentation draft:** AI-assisted synthesis uses the existing individual files and common project documentation. No approval or additional work by Mason, Joy or Bob is claimed.
 
 ### Next Steps
