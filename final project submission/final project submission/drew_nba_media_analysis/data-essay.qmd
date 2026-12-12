@@ -1,9 +1,14 @@
-# Beyond the country column
-
-**How sports media and NBA roster data represent international players**  
-Drew Bowen · IS310 Group A3 · December 2026
-
-[Repository](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3) · [Custom dataset](data/nba_media_final.csv) · [Roster audit](data/roster_audit.csv) · [Notebook](analysis.ipynb)
+---
+title: "Beyond the Country Column"
+subtitle: "How Sports Media and NBA Roster Data Represent International Players"
+author: "Drew Bowen"
+date: "2026-12-11"
+group: "A3"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
 
 ## Introduction
 
@@ -13,7 +18,7 @@ My project asks how NBA-affiliated and independent media portray international p
 
 Falcous and Maguire (2006) examine the production and portrayal of the NBA on British television, showing why the international circulation of sport raises questions about how it is represented locally. This perspective helped shift my question away from whether international players caused the league's growth and toward what sports media actually say about their identities. The distinction matters because the articles I collected are evidence of representation, not evidence of a causal relationship.
 
-## Creating the custom dataset
+## Creating the Custom Dataset
 
 The initial group dataset consisted of 75 sports-media records, with 25 each for soccer, basketball and Formula 1. I focused on the basketball strand, which contains 25 English-language articles and public interview accounts selected for their relevance to international NBA players. The inherited collection window is January 1, 2017, through October 22, 2026. Two FIBA entries have no displayed dates in the snapshot. The corpus centers on seven named players, including Giannis, Nikola Jokić, Luka Dončić, Shai Gilgeous-Alexander, Victor Wembanyama, Joel Embiid and Rui Hachimura. Two additional records focus on international players collectively.
 
@@ -31,7 +36,7 @@ The Python analysis joins the existing metadata and my November review log by ar
 
 One important decision was to revise four AI-assisted interpretations instead of treating them as settled. NBA002, for instance, became multiple belonging because Giannis's connection to Greece and his family's citizenship carried more meaning than nationality alone. NBA025 became international recognition because a roster listing countries does not necessarily portray athletes as active representatives of those countries. I confirmed the other 21 interpretations. Preserving both the original notes and the review log matters: the initial group flags are not identical to my later categories, so a numerical confusion matrix of earlier and later labels would manufacture information that was not recorded.
 
-## Auditing existing culture as data
+## Auditing Existing Culture as Data
 
 The initial audit plan focused on checking the quality of my own coding. That was necessary, but it did not fully address how culture was already represented in existing data. To make the two approaches distinct, the final audit compares the NBA's official opening-night international-player tables for [2024–25](https://www.nba.com/news/2024-25-international-players-opening-night-rosters-official-release) and [2025–26](https://www.nba.com/news/2025-26-international-players-opening-night). The league announced totals of 125 and 135 international players respectively. These releases also appear in my media corpus as NBA024 and NBA025; their pre-existing roster rows are a separate representation from their accompanying articles.
 
@@ -49,7 +54,7 @@ With AI-assisted extraction, the audit located each of my seven named players in
 
 The extra ties column is valuable: both editions associate Giannis with Nigeria in addition to Greece, Wembanyama with the Democratic Republic of the Congo in addition to France, and Hachimura with Benin in addition to Japan. None of the seven country or extra-tie values changes across the two snapshots. The team differs only for Dončić, whose entry changes from Dallas to the Lakers. These categories describe the league's published classifications at opening night. A blank extra-tie cell is not proof that a player has no other affiliation.
 
-## What the datasets reveal together
+## What the Datasets Reveal Together
 
 Embiid is a particularly useful example. In both tables the league lists Cameroon and leaves the additional geographical tie field empty. Yet my media record NBA019 describes his decision to represent the United States, and NBA020 discusses his relationship with Cameroon alongside other national-team possibilities. Both are coded multiple belonging. The discrepancy is not necessarily an error in the roster. Rather, a primary country column cannot express the difference between country of origin, citizenship, national-team eligibility, and a player's actual decision to play for a team. Likewise, Dončić's Slovenia label remains constant despite his change of NBA club and the community attachment discussed in NBA008.
 
@@ -63,7 +68,7 @@ Hutchins and Rowe (2012) describe a changing sports-media environment in which t
 
 Only two records present measured audience data (NBA010 and NBA017), while six contain no substantive audience claim. Five offer anecdotal observations and three directly quote audience members. Two use league or team claims. Therefore, even articles about international popularity often cannot quantify audience growth. The NBA's own roster numbers count international participation, not the effects of media on fans. Treating these different measures as interchangeable would undermine the research question.
 
-## Limits, ethics, and uncertainty
+## Limits, Ethics, and Uncertainty
 
 My purposive sample is small, English-language, weighted toward prominent players and particular events, and not representative of global NBA reporting. Several articles involve the same player; a count of articles is not a count of people. Two Sports Business Journal sources may require subscriptions, although my November log records personal review. The selection process does not preserve a complete candidate-search log, so discovery cannot be exactly repeated even though the analysis of the saved sample can.
 
@@ -73,11 +78,17 @@ One primary category also flattens genuinely overlapping portrayals. Future work
 
 The most important lesson is that culture as data depends on how we decide what to preserve. The league's structured table helps compare participation across seasons but cannot stand in for the cultural narratives in sports reporting. My own categories also leave some meanings outside the dataset. Documenting those boundaries, preserving evidence, and distinguishing audience claims from audience measurement make the data more useful for anyone studying sports as a form of national and global culture.
 
-## Reproducibility and reuse
+## Reproducibility and Reuse
 
-The [README](README.md), [codebook](codebook.md), [audit write-up](audit-summary.md), [review log](reviews/nba_review_log.csv), and [analysis script](analysis.py) document the evidence and reconstruction steps. Cite the project and relevant original sources and preserve evidence, dates, review statuses and limitations. Article rights remain with the source publishers. The [AI-use log](ai-chat-log.md) explains the assistance involved in preparing this final draft.
+- **Group repository:** [IS310 Group A3](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3)
+- **Custom dataset:** [nba_media_final.csv](data/nba_media_final.csv)
+- **Audit dataset:** [roster_audit.csv](data/roster_audit.csv)
+- **Notebook and code:** [analysis.ipynb](analysis.ipynb) and [analysis.py](analysis.py)
+- **Documentation:** [README](README.md), [codebook](codebook.md), [audit write-up](audit-summary.md), and [AI-use log](ai-chat-log.md)
+- **License and reuse conditions:** See the [repository reuse terms](../../../LICENSE). Preserve provenance, evidence notes, review statuses, and limitations. Original publishers retain rights to their articles.
+- **Suggested citation:** Bowen, D. (2026). *Beyond the Country Column: How Sports Media and NBA Roster Data Represent International Players*. IS310, Group A3, University of Illinois Urbana-Champaign.
 
-## Works cited
+## Works Cited
 
 - Falcous, M., & Maguire, J. (2006). Imagining “America”: The NBA and local–global mediascapes. *International Review for the Sociology of Sport, 41*(1), 59–78. https://doi.org/10.1177/1012690206066961
 - Hutchins, B., & Rowe, D. (2012). *Sport beyond television: The internet, digital media and the rise of networked media sport.* Routledge. https://doi.org/10.4324/9780203120415
