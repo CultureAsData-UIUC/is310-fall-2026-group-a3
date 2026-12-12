@@ -8,11 +8,11 @@ This review package was prepared from the supplied main-branch ZIP. It is not a 
 - [x] Documentation for both transformations, codebook, provenance, reuse limits and revision log.
 - [x] Existing-data audit distinct from internal validation: 14 NBA roster rows and generated comparison.
 - [x] Computational work: validated Python script, reproducible notebook, generated tables and two charts.
-- [x] Essay draft in Markdown; approximately 1,600 prose words excluding references/tables/captions, at least three published scholarship sources, specific examples, pivot and limitations.
+- [x] Revised individual data essay in Quarto Markdown.
 - [x] Relevant AI exchanges documented.
 - [x] Drew verified all 14 roster records and successfully reran the script and notebook.
 - [ ] Drew reads and owns the final essay and verifies examples and scholarly interpretations, adds any relevant missing prior AI exchanges, and updates the review record.
-- [ ] Compare with the exact official data-essay template if available; its .qmd download did not resolve in the accessible web lookup, so the draft follows the required sections explicitly described by the rubric.
+- [x] Final essay formatted using the official data essay template.
 
 ## Collaborative requirements
 

@@ -12,7 +12,7 @@ The custom dataset contains 25 purposely selected English-language articles and 
 
 | File | Purpose |
 |---|---|
-| [Data essay](data-essay.md) | Public-facing synthesis of custom data, audit, and scholarship |
+| [Data essay](data-essay.qmd) | Public-facing synthesis of custom data, audit, and scholarship |
 | [Final media dataset](data/nba_media_final.csv) | 25 article-level records joining inherited metadata and Drew's documented November 19 review |
 | [Inherited dataset](data/inherited_nba_media_dataset.csv) | Unchanged October input; provisional flags and original provenance |
 | [Review log](reviews/nba_review_log.csv) | Unchanged November decisions and evidence notes |

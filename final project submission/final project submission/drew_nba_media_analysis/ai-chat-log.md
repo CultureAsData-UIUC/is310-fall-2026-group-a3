@@ -29,3 +29,10 @@ Pending: Drew checks the 14 roster rows against source URLs/locators, re-runs th
 ## Final audit verification
 
 Drew confirmed the 14 roster records. The verification statuses were updated, and the computational analysis was successfully rerun.
+
+## December 11 — Final essay revision
+
+Drew revised the individual data essay in his own words.
+AI assisted with formatting, major grammatical and spelling
+corrections, and consistency with the official data essay template.
+The research argument and individual interpretation were retained.
