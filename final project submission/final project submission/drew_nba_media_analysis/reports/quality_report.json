@@ -1,0 +1,60 @@
+{
+  "media_articles": 25,
+  "provenance": {
+    "independent": 16,
+    "institutional": 9
+  },
+  "frames": {
+    "national_representative": 7,
+    "multiple_belonging": 5,
+    "local_hero": 3,
+    "diasporic_connection": 2,
+    "global_celebrity": 3,
+    "commercial_market": 4,
+    "international_recognition": 1
+  },
+  "audience_evidence": {
+    "direct_audience_quote": 3,
+    "no_audience_claim": 6,
+    "player_or_coach_quote": 4,
+    "anecdotal_observation": 5,
+    "measured_data": 2,
+    "journalist_inference": 3,
+    "league_or_team_claim": 2
+  },
+  "decision_type": {
+    "confirmed": 21,
+    "revised": 4
+  },
+  "subscription_items": [
+    "NBA010",
+    "NBA018"
+  ],
+  "undated_items": [
+    "NBA004",
+    "NBA005"
+  ],
+  "initial_scope": {
+    "article_body": 2,
+    "article_excerpt": 23
+  },
+  "named_players": 7,
+  "named_articles": 23,
+  "excluded_aggregate_items": [
+    "NBA024",
+    "NBA025"
+  ],
+  "roster_player_seasons": 14,
+  "ties_stated_by_season": {
+    "2024-25": 3,
+    "2025-26": 3
+  },
+  "team_changes": [
+    "Luka Doncic"
+  ],
+  "country_changes": [],
+  "tie_changes": [],
+  "roster_review_status": {
+    "student_verified": 14
+  }
+}
