@@ -1,0 +1,8 @@
+media_subject,media_item_ids,media_article_count,country_2024_25,country_2025_26,tie_2024_25,tie_2025_26,team_2024_25,team_2025_26,country_changed,tie_changed,team_changed
+Giannis Antetokounmpo,NBA001|NBA002|NBA014|NBA015,4,Greece,Greece,Nigeria,Nigeria,Milwaukee Bucks,Milwaukee Bucks,no,no,no
+Joel Embiid,NBA019|NBA020,2,Cameroon,Cameroon,,,Philadelphia 76ers,Philadelphia 76ers,no,no,no
+Luka Doncic,NBA007|NBA008|NBA009|NBA010,4,Slovenia,Slovenia,,,Dallas Mavericks,Los Angeles Lakers,no,no,yes
+Nikola Jokic,NBA003|NBA004|NBA005|NBA006,4,Serbia,Serbia,,,Denver Nuggets,Denver Nuggets,no,no,no
+Rui Hachimura,NBA021|NBA022|NBA023,3,Japan,Japan,Benin,Benin,Los Angeles Lakers,Los Angeles Lakers,no,no,no
+Shai Gilgeous-Alexander,NBA011|NBA012|NBA013,3,Canada,Canada,,,Oklahoma City Thunder,Oklahoma City Thunder,no,no,no
+Victor Wembanyama,NBA016|NBA017|NBA018,3,France,France,Democratic Republic of the Congo,Democratic Republic of the Congo,San Antonio Spurs,San Antonio Spurs,no,no,no
