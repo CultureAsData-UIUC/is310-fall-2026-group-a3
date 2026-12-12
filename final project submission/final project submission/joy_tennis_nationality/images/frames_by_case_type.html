@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-e008ad747f41a8efc3b742ac680f1849"}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "case_type", "title": "Case type", "type": "nominal"}, "tooltip": [{"field": "case_type", "type": "nominal"}, {"field": "frame_primary", "type": "nominal"}, {"field": "items", "type": "quantitative"}], "x": {"field": "items", "title": "Items (primary frame)", "type": "quantitative"}, "y": {"field": "frame_primary", "sort": "-x", "title": null, "type": "nominal"}}, "title": "Primary frame by case type (n = 75 items)", "width": 420, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-e008ad747f41a8efc3b742ac680f1849": [{"case_type": "federation_switch", "frame_primary": "belonging_homecoming", "items": 10}, {"case_type": "federation_switch", "frame_primary": "flag_of_convenience", "items": 9}, {"case_type": "federation_switch", "frame_primary": "loyalty_betrayal", "items": 2}, {"case_type": "federation_switch", "frame_primary": "multiple_identity", "items": 4}, {"case_type": "federation_switch", "frame_primary": "national_claiming", "items": 4}, {"case_type": "federation_switch", "frame_primary": "opportunity_funding", "items": 16}, {"case_type": "federation_switch", "frame_primary": "other", "items": 4}, {"case_type": "federation_switch", "frame_primary": "politics_war", "items": 5}, {"case_type": "federation_switch", "frame_primary": "pragmatic_career", "items": 5}, {"case_type": "neutral_status", "frame_primary": "belonging_homecoming", "items": 1}, {"case_type": "neutral_status", "frame_primary": "loyalty_betrayal", "items": 1}, {"case_type": "neutral_status", "frame_primary": "national_claiming", "items": 1}, {"case_type": "neutral_status", "frame_primary": "politics_war", "items": 13}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

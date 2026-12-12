@@ -1,0 +1,26 @@
+player,expected_representation,match_ioc,appearances,first_tourney_date,last_tourney_date,code_matches_representation
+Alexander Bublik,RUS,KAZ,4,20160919,20161017,no
+Alexander Bublik,KAZ,KAZ,387,20170116,20260525,yes
+Alexander Shevchenko,no_flag,KAZ,36,20220725,20231106,no
+Alexander Shevchenko,ambiguous: no_flag or KAZ,KAZ,8,20240101,20240129,unclear
+Alexander Shevchenko,KAZ,KAZ,93,20240205,20260525,yes
+Andrey Golubev,RUS,KAZ,1,20071231,20071231,no
+Andrey Golubev,ambiguous: RUS or KAZ,KAZ,10,20080721,20081020,unclear
+Andrey Golubev,KAZ,KAZ,171,20090119,20150921,yes
+Andrey Rublev,RUS,RUS,315,20140912,20220221,yes
+Andrey Rublev,no_flag,RUS,299,20220307,20260525,no
+Aryna Sabalenka,BLR,BLR,262,20170211,20220221,yes
+Aryna Sabalenka,no_flag,BLR,296,20220307,20260525,no
+Daria Kasatkina,RUS,RUS,315,20141013,20220221,yes
+Daria Kasatkina,no_flag,RUS,179,20220307,20241104,no
+Daria Kasatkina,no_flag,AUS,14,20241230,20250217,no
+Daria Kasatkina,ambiguous: no_flag or AUS,AUS,5,20250305,20250331,unclear
+Daria Kasatkina,AUS,AUS,41,20250422,20260525,yes
+Elena Rybakina,RUS,KAZ,1,20171016,20171016,no
+Elena Rybakina,ambiguous: RUS or KAZ,KAZ,5,20180129,20180521,unclear
+Elena Rybakina,KAZ,KAZ,432,20190422,20260525,yes
+Mikhail Kukushkin,ambiguous: RUS or KAZ,KAZ,8,20080428,20081020,unclear
+Mikhail Kukushkin,KAZ,KAZ,406,20090206,20250127,yes
+Yulia Putintseva,RUS,KAZ,1,20101018,20101018,no
+Yulia Putintseva,ambiguous: RUS or KAZ,KAZ,3,20120409,20120709,unclear
+Yulia Putintseva,KAZ,KAZ,554,20130114,20260525,yes

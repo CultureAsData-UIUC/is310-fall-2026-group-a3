@@ -6,3 +6,6 @@ Milestone 2/joy_tennis_nationality/snapshots/
 .venv/
 # Sackmann data pulled locally for the audit preview (re-download with audit_preview.py instructions)
 Milestone 2/joy_tennis_nationality/sackmann_raw/
+# Joy final folder: local links to the raw snapshots and Sackmann files above
+final project submission/final project submission/joy_tennis_nationality/snapshots
+final project submission/final project submission/joy_tennis_nationality/sackmann_raw

@@ -1,0 +1,32 @@
+metric,value,note
+atp_match_rows,53172,"main-draw singles rows, files 2008 to 2026"
+atp_player_appearances,106344,one per winner or loser slot
+atp_distinct_players,1985,
+atp_blank_ioc_appearances,0,
+atp_appearances_in_file_of_other_year,860,tourney_date year differs from the file it sits in (late December starts filed with the next season)
+atp_last_tourney_date,20260525,
+wta_match_rows,49437,"main-draw singles rows, files 2008 to 2026"
+wta_player_appearances,98874,one per winner or loser slot
+wta_distinct_players,1924,
+wta_blank_ioc_appearances,0,
+wta_appearances_in_file_of_other_year,876,tourney_date year differs from the file it sits in (late December starts filed with the next season)
+wta_last_tourney_date,20260525,
+players_with_more_than_one_match_code,7,atp and wta combined
+atp_players_with_more_than_one_match_code,1,
+wta_players_with_more_than_one_match_code,6,
+season_files_where_one_player_has_two_codes,0,0 means every change lines up with a file boundary
+code_changes_between_2024_and_2025_files,4,
+appearances_disagreeing_with_players_file,676,
+players_disagreeing_with_players_file,8,
+pairs_checked,34,
+match_appearances_with_ioc_side_of_pair,36512,
+match_appearances_with_iso_side_of_pair,6,
+players_file_rows_with_ioc_side_of_pair,18503,
+players_file_rows_with_iso_side_of_pair,100,
+atp_distinct_match_codes,114,
+wta_distinct_match_codes,116,
+distinct_match_codes_both_tours,136,
+sample_appearances_code_matches_representation_yes,2976,
+sample_appearances_code_matches_representation_no,831,
+sample_appearances_code_matches_representation_unclear,39,
+sample_appearances_no_flag_but_coded,824,appearances while the player competed without a flag; Sackmann has no code for that

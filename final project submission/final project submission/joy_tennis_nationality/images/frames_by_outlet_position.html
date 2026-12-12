@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "layer": [{"mark": {"type": "rect"}, "encoding": {"color": {"field": "items", "title": "Items", "type": "quantitative"}, "tooltip": [{"field": "outlet_position", "type": "nominal"}, {"field": "frame_primary", "type": "nominal"}, {"field": "items", "type": "quantitative"}], "x": {"field": "outlet_position", "sort": ["old_country", "new_country", "elsewhere"], "title": "Outlet position", "type": "nominal"}, "y": {"field": "frame_primary", "title": null, "type": "nominal"}}, "title": "Primary frame by outlet position (counts)"}, {"mark": {"type": "text", "baseline": "middle"}, "encoding": {"color": {"value": "black"}, "text": {"field": "items", "type": "quantitative"}, "tooltip": [{"field": "outlet_position", "type": "nominal"}, {"field": "frame_primary", "type": "nominal"}, {"field": "items", "type": "quantitative"}], "x": {"field": "outlet_position", "sort": ["old_country", "new_country", "elsewhere"], "title": "Outlet position", "type": "nominal"}, "y": {"field": "frame_primary", "title": null, "type": "nominal"}}, "title": "Primary frame by outlet position (counts)"}], "data": {"name": "data-0594e226908a31ce6432fbcf265bec8a"}, "width": 260, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-0594e226908a31ce6432fbcf265bec8a": [{"outlet_position": "elsewhere", "frame_primary": "belonging_homecoming", "items": 4}, {"outlet_position": "elsewhere", "frame_primary": "flag_of_convenience", "items": 9}, {"outlet_position": "elsewhere", "frame_primary": "loyalty_betrayal", "items": 3}, {"outlet_position": "elsewhere", "frame_primary": "multiple_identity", "items": 4}, {"outlet_position": "elsewhere", "frame_primary": "national_claiming", "items": 2}, {"outlet_position": "elsewhere", "frame_primary": "opportunity_funding", "items": 3}, {"outlet_position": "elsewhere", "frame_primary": "other", "items": 2}, {"outlet_position": "elsewhere", "frame_primary": "politics_war", "items": 18}, {"outlet_position": "elsewhere", "frame_primary": "pragmatic_career", "items": 3}, {"outlet_position": "new_country", "frame_primary": "belonging_homecoming", "items": 5}, {"outlet_position": "new_country", "frame_primary": "national_claiming", "items": 2}, {"outlet_position": "new_country", "frame_primary": "opportunity_funding", "items": 9}, {"outlet_position": "new_country", "frame_primary": "other", "items": 2}, {"outlet_position": "new_country", "frame_primary": "pragmatic_career", "items": 1}, {"outlet_position": "old_country", "frame_primary": "belonging_homecoming", "items": 2}, {"outlet_position": "old_country", "frame_primary": "national_claiming", "items": 1}, {"outlet_position": "old_country", "frame_primary": "opportunity_funding", "items": 4}, {"outlet_position": "old_country", "frame_primary": "pragmatic_career", "items": 1}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
