@@ -17,7 +17,7 @@ This review package was prepared from the supplied main-branch ZIP. It is not a 
 ## Collaborative requirements
 
 - [x] Group overview, navigation and reuse guidance updated to existing files without claiming peers' unfinished work.
-- [x] Five draft collective principles using the official template and specific group-project evidence.
+- [x] Five collaboratively developed collective principles using the official template and specific group-project evidence.
 - [x] Dated history preserved in group-work-log.md; added documented Drew and Joy contributions and this draft-preparation session.
 - [ ] Group confirms full contributor names, missing dated meeting/contribution details, actual division of labor and approved final principles.
 - [ ] Assign a final license with all relevant contributors' agreement; proposed restrictive terms are included but not a final grant.

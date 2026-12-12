@@ -125,6 +125,14 @@ This log records dated project work and group meetings. The entries below draw o
 - **Mason:** Rehearse the Aaronson example and GitHub walkthrough, review the evidence and essay, and coordinate adding the soccer folder to the final group submission.
 - **Group:** Confirm the principles and demo roles, add dated contributions from the remaining members, and verify this log together.
 
+## 2026-12-08 — Final Group Presentation
+
+### Contributions
+
+- **Drew:** Revised presentation slides, delivered the group introduction,
+  discussed the shared research focus, and presented his individual research
+  on international NBA players and cultural representation in sports media.
+
 ## 2026-12-11
 
 ### What We Worked On
@@ -152,3 +160,9 @@ This log records dated project work and group meetings. The entries below draw o
 - Add meeting dates, attendance, specific shared decisions, and contributions omitted from the files, including the December 8 presentation and feedback. Dates elsewhere identify documented work or commits, not necessarily meetings.
 - Confirm Joy's full name, Bob's individual completion/verification and final submission responsibilities, and any other contributors or changed roles.
 - Record who reviewed and approved the collective principles, repository reuse policy, and final submission.
+
+## Collaborative development of research principles
+
+All group members contributed insights from their individual research
+and collectively developed shared principles for working with sports
+and cultural data.
