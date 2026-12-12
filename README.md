@@ -13,7 +13,6 @@ The materials include public articles and interviews, structured rosters, athlet
 | Drew Bowen — international NBA players, identity and global audiences | [Beyond the country column](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/data-essay.qmd) (final individual essay) | [Overview](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/README.md) · [25 media articles](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/data/nba_media_final.csv) · [Roster audit](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/data/roster_audit.csv) |
 | Mason Le — U.S. soccer mobility and opportunity | [Who gets a route to Europe?](final%20project%20submission/final%20project%20submission/mason_soccer_mobility/data-essay.qmd) (existing draft) | [Overview](final%20project%20submission/final%20project%20submission/mason_soccer_mobility/README.md) · [25 accounts](final%20project%20submission/final%20project%20submission/mason_soccer_mobility/accounts.csv) · [Profile audit](final%20project%20submission/final%20project%20submission/mason_soccer_mobility/profile_audit.csv) |
 | Joy — tennis nationality switching | Final essay not present in the available snapshot | [Milestone 2 overview](Milestone%202/joy_tennis_nationality/README.md) · [75 media items](Milestone%202/joy_tennis_nationality/data/tennis_nationality_dataset.csv) · [Audit preview](Milestone%202/joy_tennis_nationality/reports/audit_preview_summary.md) |
-| Bob Zou — Formula 1 national allegiance | Final essay not present in the available snapshot | [Shared 75-item provisional sports-media dataset, filter strand=f1_allegiance](Milestone%202/IS310_Milestone_2_Dataset/data/sports_media_dataset.csv) · [Shared codebook](Milestone%202/IS310_Milestone_2_Dataset/codebook.md) |
 
 The November and December documents record different progress and validation statuses. A file listed as provisional is not presented as personally verified. Confirm the latest individual folders and contributions with the group before final submission.
 
@@ -38,4 +37,4 @@ See [LICENSE](LICENSE) for the restrictive reuse terms. Original publishers reta
 
 ## Contributors
 
-Mason Le, Drew Bowen, Bob Zou and Joy (as identified in the available repository's planning and tennis documentation). Confirm the final contributor list and attribution with the group.
+Drew Bowen, Mason Le, and Joy.
