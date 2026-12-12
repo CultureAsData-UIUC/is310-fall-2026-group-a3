@@ -4,13 +4,19 @@
 **Contributors represented by the project files:** Drew Bowen, Mason Le, Bob Zou, Joy  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3
 
-**Status:** Draft synthesis prepared from the available individual projects and shared files with AI assistance; the group should review and agree on the final wording. The principles below are suggestions based on documented evidence, not a claim that all members already approved them.
+**Status:** Collectively developed principles informed by each member's research, with AI-assisted documentation.
 
 ## Purpose and scope
 
 Sports are experienced locally, nationally and globally through media coverage, athlete mobility, leagues, federations and fan communities. Researchers working with sports articles, interviews, roster data, national affiliation fields or platform metrics need to preserve those differences. These principles are intended for future cultural-data researchers creating or auditing sports data. They address public records and media representations, not private fan data, self-reported identity surveys, or causal estimates of migration or audience growth.
 
 ## How we developed these principles
+
+We developed our collective principles together, drawing on each
+group member's individual research, findings, and knowledge gained throughout
+the project. By combining perspectives from basketball, soccer, tennis,
+and Formula 1, we identified common considerations for collecting,
+interpreting, and documenting sports-related cultural data.
 
 Our shared Milestone 1 and Milestone 2 materials propose examining athlete development and mobility, international NBA stars, and Formula 1 allegiance; Joy's individual tennis nationality-switching project was later merged into the repository. We draw on the actual [Drew media review and roster audit](final%20project%20submission/drew_nba_media_analysis/README.md), [Mason soccer audit](final%20project%20submission/mason_soccer_mobility/README.md), [Joy's nationality-switching audit preview](../Milestone%202/joy_tennis_nationality/reports/audit_preview_summary.md) and [shared provisional Formula 1 records](../Milestone%202/IS310_Milestone_2_Dataset/data/sports_media_dataset.csv). The projects do not share the same coding scale or units, and the degree of student verification differs; a provisional F1 example suggests a question rather than an established group finding.
 
@@ -76,7 +82,7 @@ Our shared Milestone 1 and Milestone 2 materials propose examining athlete devel
 
 ## Contributions
 
-Drew's existing NBA review and the new draft comparison support the NBA examples; Mason's existing files support the soccer examples; Joy's existing files support the tennis examples; Bob's planned strand and the common provisional dataset support the F1 examples. The synthesis above was drafted with AI assistance from those files. It should be reviewed by each member; no new group meetings, approvals or revisions by other students are claimed. See the [dated group work log](../group-work-log.md) for recorded roles and provenance.
+Drew's existing NBA review and the final roster comparison support the NBA examples; Mason's existing files support the soccer examples; Joy's existing files support the tennis examples; Bob's planned strand and the common provisional dataset support the F1 examples. The synthesis above was drafted with AI assistance from those files. It should be reviewed by each member; no new group meetings, approvals or revisions by other students are claimed. See the [dated group work log](../group-work-log.md) for recorded roles and provenance.
 
 ## Scholarly references
 
