@@ -9,7 +9,6 @@ This log records dated project work and group meetings. The entries below draw o
 - **Mason Le:** Soccer development and athlete mobility. Project planning, organization of the individual soccer dataset, passage-based coding revisions, and preparation of the roster audit and soccer presentation example.
 - **Drew Bowen:** International NBA player coverage. Defined the NBA cultural-framing question, personally reviewed 25 inherited NBA article records as documented on November 19, and recorded evidence, codebook and confirmation/revision decisions. The final individual draft includes a separate NBA roster audit and computation with disclosed AI assistance.
 - **Joy:** Tennis nationality-switching project. The Milestone 2 folder documents 75 items, source collection, coding and approval, and a Sackmann match-data audit preview.
-- **Bob Zou:** Formula 1 national allegiance, planned in Milestone 1 and the October group draft; the shared data contain 25 provisional F1 records. Specific completion/verification and final submission contributions are not established by this snapshot.
 - **Group follow-up:** Confirm missing named responsibilities and meeting details rather than inventing them.
 
 ## 2026-09-15
@@ -148,7 +147,7 @@ This log records dated project work and group meetings. The entries below draw o
 ### Contributions
 
 - **Drew's strand:** the November records underpin the final custom dataset; AI-assisted code, calculations, roster extraction, figures, and essay draft are documented in the [final project folder](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/README.md). Drew verified all 14 roster records, successfully reran the Python analysis and Jupyter notebook, and committed his individual Milestone 4 work separately.
-- **Shared documentation draft:** AI-assisted synthesis uses the existing individual files and common project documentation. No approval or additional work by Mason, Joy or Bob is claimed.
+- **Shared documentation draft:** AI-assisted synthesis uses the existing individual files and common project documentation. No approval or additional work by Mason or Joy is claimed.
 
 ### Next Steps
 
@@ -158,7 +157,7 @@ This log records dated project work and group meetings. The entries below draw o
 ## Details requiring group confirmation
 
 - Add meeting dates, attendance, specific shared decisions, and contributions omitted from the files, including the December 8 presentation and feedback. Dates elsewhere identify documented work or commits, not necessarily meetings.
-- Confirm Joy's full name, Bob's individual completion/verification and final submission responsibilities, and any other contributors or changed roles.
+- Confirm Joy's full name and final submission responsibilities, and any other contributors or changed roles.
 - Record who reviewed and approved the collective principles, repository reuse policy, and final submission.
 
 ## Collaborative development of research principles

@@ -1,7 +1,7 @@
 # Sports across borders: collective principles for working with sports cultural data
 
 **Group:** A3 · IS310 Fall 2026  
-**Contributors represented by the project files:** Drew Bowen, Mason Le, Bob Zou, Joy  
+**Contributors represented by the project files:** Drew Bowen, Mason Le, Joy  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3
 
 **Status:** Collectively developed principles informed by each member's research, with AI-assisted documentation.
@@ -14,11 +14,10 @@ Sports are experienced locally, nationally and globally through media coverage, 
 
 We developed our collective principles together, drawing on each
 group member's individual research, findings, and knowledge gained throughout
-the project. By combining perspectives from basketball, soccer, tennis,
-and Formula 1, we identified common considerations for collecting,
+the project. By combining perspectives from basketball, soccer, and tennis, we identified common considerations for collecting,
 interpreting, and documenting sports-related cultural data.
 
-Our shared Milestone 1 and Milestone 2 materials propose examining athlete development and mobility, international NBA stars, and Formula 1 allegiance; Joy's individual tennis nationality-switching project was later merged into the repository. We draw on the actual [Drew media review and roster audit](final%20project%20submission/drew_nba_media_analysis/README.md), [Mason soccer audit](final%20project%20submission/mason_soccer_mobility/README.md), [Joy's nationality-switching audit preview](../Milestone%202/joy_tennis_nationality/reports/audit_preview_summary.md) and [shared provisional Formula 1 records](../Milestone%202/IS310_Milestone_2_Dataset/data/sports_media_dataset.csv). The projects do not share the same coding scale or units, and the degree of student verification differs; a provisional F1 example suggests a question rather than an established group finding.
+Our shared Milestone 1 and Milestone 2 materials propose examining athlete development and mobility, international NBA stars; Joy's individual tennis nationality-switching project was later merged into the repository. We draw on the actual [Drew media review and roster audit](final%20project%20submission/drew_nba_media_analysis/README.md), [Mason soccer audit](final%20project%20submission/mason_soccer_mobility/README.md), [Joy's nationality-switching audit preview](../Milestone%202/joy_tennis_nationality/reports/audit_preview_summary.md). The projects do not share the same coding scale or units, and the degree of student verification differs.
 
 ## Principle 1: Keep country, team, citizenship and belonging separate
 
@@ -26,7 +25,7 @@ Our shared Milestone 1 and Milestone 2 materials propose examining athlete devel
 
 **Why it matters:** Athletes' connections cross borders and can change over time. Institutional categories are not necessarily the same as an athlete's narrated experience.
 
-**Evidence:** In Drew's dataset NBA019–020 discuss Embiid's national-team choice and ties; the NBA's two roster tables instead list Cameroon and leave the additional ties cell blank. Mason's U.S. Soccer cards distinguish club, hometown and place of birth; the linked bios provide additional detail. Joy's tennis audit finds that Shevchenko's KAZ match codes appear before his documented 2024 switch (36 appearances in the preview). The shared provisional F1007 record concerns potentially competing Italian allegiances to Antonelli and Ferrari. Falcous and Maguire (2006) and Slater et al. (2023) provide useful context for locally mediated sports identity.
+**Evidence:** In Drew's dataset NBA019–020 discuss Embiid's national-team choice and ties; the NBA's two roster tables instead list Cameroon and leave the additional ties cell blank. Mason's U.S. Soccer cards distinguish club, hometown and place of birth; the linked bios provide additional detail. Joy's tennis audit finds that Shevchenko's KAZ match codes appear before his documented 2024 switch (36 appearances in the preview). Falcous and Maguire (2006) and Slater et al. (2023) provide useful context for locally mediated sports identity.
 
 **Recommended practice:** Keep original source fields and source-defined meanings. Use separate time-indexed fields or evidence notes for different affiliations; preserve multiple connections without guessing citizenship.
 
@@ -50,7 +49,7 @@ Our shared Milestone 1 and Milestone 2 materials propose examining athlete devel
 
 **Why it matters:** Popularity is not directly established by repeated mentions or an athlete's statement. Hutchins and Rowe (2012) emphasize a changing networked sports-media environment, making the differences among media participants and forms consequential.
 
-**Evidence:** Drew's reviewed sample has only two measured-data articles (NBA010, NBA017) out of 25; six make no substantial audience claim. NBA023 records a team claim about Japanese-language outreach rather than an independently measured result. The provisional F1002 note describes a driver's account of Italian fans, not a fan survey.
+**Evidence:** Drew's reviewed sample has only two measured-data articles (NBA010, NBA017) out of 25; six make no substantial audience claim. NBA023 records a team claim about Japanese-language outreach rather than an independently measured result.
 
 **Recommended practice:** Code evidence type in addition to portrayal. State who reported a measurement, its denominator and period if available. Keep claims scoped to the source and avoid inferring causality or audience nationality from country or publisher labels.
 
@@ -82,7 +81,7 @@ Our shared Milestone 1 and Milestone 2 materials propose examining athlete devel
 
 ## Contributions
 
-Drew's existing NBA review and the final roster comparison support the NBA examples; Mason's existing files support the soccer examples; Joy's existing files support the tennis examples; Bob's planned strand and the common provisional dataset support the F1 examples. The synthesis above was drafted with AI assistance from those files. It should be reviewed by each member; no new group meetings, approvals or revisions by other students are claimed. See the [dated group work log](../group-work-log.md) for recorded roles and provenance.
+Drew's existing NBA review and the final roster comparison support the NBA examples; Mason's existing files support the soccer examples; Joy's existing files support the tennis examples. The synthesis above was drafted with AI assistance from those files. It should be reviewed by each member; no new group meetings, approvals or revisions by other students are claimed. See the [dated group work log](../group-work-log.md) for recorded roles and provenance.
 
 ## Scholarly references
 
