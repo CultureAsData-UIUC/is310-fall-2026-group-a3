@@ -7,7 +7,10 @@ This log records dated project work and group meetings. The entries below draw o
 ## Division of labor
 
 - **Mason Le:** Soccer development and athlete mobility. Project planning, organization of the individual soccer dataset, passage-based coding revisions, and preparation of the roster audit and soccer presentation example.
-- **Group follow-up:** Each member should add their project responsibilities, shared tasks, and contributions to this summary and the relevant dated entries.
+- **Drew Bowen:** International NBA player coverage. Defined the NBA cultural-framing question, personally reviewed 25 inherited NBA article records as documented on November 19, and recorded evidence, codebook and confirmation/revision decisions. The final individual draft includes a separate NBA roster audit and computation with disclosed AI assistance.
+- **Joy:** Tennis nationality-switching project. The Milestone 2 folder documents 75 items, source collection, coding and approval, and a Sackmann match-data audit preview.
+- **Bob Zou:** Formula 1 national allegiance, planned in Milestone 1 and the October group draft; the shared data contain 25 provisional F1 records. Specific completion/verification and final submission contributions are not established by this snapshot.
+- **Group follow-up:** Confirm missing named responsibilities and meeting details rather than inventing them.
 
 ## 2026-09-15
 
@@ -59,6 +62,8 @@ This log records dated project work and group meetings. The entries below draw o
 
 - **Mason:** Merged Joy’s Milestone 2 pull request. [Pull request #3](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/pull/3) · [Merge commit](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a3/commit/333f2fbd72d3300b176e1bd049288eac97d5aff0)
 
+- **Joy:** The tennis folder records completion of the 75-item review/approval on November 1. [Tennis README](Milestone%202/joy_tennis_nationality/README.md)
+
 ### Next Steps
 
 - **Mason:** Continue organizing the individual soccer work.
@@ -81,6 +86,25 @@ This log records dated project work and group meetings. The entries below draw o
 
 - **Mason:** Expand the audit and complete personal review of the media classifications, starting with the three accounts that rely on indexed excerpts.
 
+## 2026-11-19
+
+### What We Worked On
+
+- Individual NBA strand revision and documentation.
+
+### Decisions
+
+- Drew distinguished dominant cultural frames from audience-evidence types and preserved the original shared metadata and individual review decisions as separate files.
+- Twenty-one interpretations were confirmed; four were revised (NBA002, NBA008, NBA018, NBA025). Two subscription-dependent sources were flagged as such.
+
+### Contributions
+
+- **Drew:** The November 19 [review log](Milestone%202/Drew_NBA_Media_Analysis/reviews/nba_review_log.csv), [codebook](Milestone%202/Drew_NBA_Media_Analysis/codebook.md), [reflection](Milestone%202/Drew_NBA_Media_Analysis/reflection.md), and [audit plan](Milestone%202/Drew_NBA_Media_Analysis/audit_plan.md) document his own NBA research and interpretive choices.
+
+### Next Steps
+
+- **Drew:** Carry the reviewed 25-record sample into Milestone 4 and distinguish a structural quality check from an audit of an external existing data source.
+
 ## 2026-12-05
 
 ### What We Worked On
@@ -101,22 +125,30 @@ This log records dated project work and group meetings. The entries below draw o
 - **Mason:** Rehearse the Aaronson example and GitHub walkthrough, review the evidence and essay, and coordinate adding the soccer folder to the final group submission.
 - **Group:** Confirm the principles and demo roles, add dated contributions from the remaining members, and verify this log together.
 
-## Template for additional sessions
+## 2026-12-11
 
-### YYYY-MM-DD
+### What We Worked On
 
-#### What We Worked On
+- Prepared a review copy of Drew's final project and shared documentation using the merged repository snapshot.
 
-- Add the focus of the meeting or work session.
+### Decisions
 
-#### Decisions
+- Preserved Milestone 2 files and Mason's existing final files unchanged.
+- Drafted a separate NBA roster-table audit of the seven named players across two season releases to connect the custom media records to structured institutional data.
+- Maintained the existing directory layout to preserve links. Prepared proposed collective principles and a restrictive-license draft for group review.
 
-- Record the choices the group made and any questions still open.
+### Contributions
 
-#### Contributions
+- **Drew's strand:** the November records underpin the final custom dataset; AI-assisted code, calculations, roster extraction, figures, and essay draft are documented in the [final project folder](final%20project%20submission/final%20project%20submission/drew_nba_media_analysis/README.md). Drew verified all 14 roster records, successfully reran the Python analysis and Jupyter notebook, and committed his individual Milestone 4 work separately.
+- **Shared documentation draft:** AI-assisted synthesis uses the existing individual files and common project documentation. No approval or additional work by Mason, Joy or Bob is claimed.
 
-- Add each contributor’s first name and the specific work they did. Link to evidence when available.
+### Next Steps
 
-#### Next Steps
+- **Drew:** Review the 14 roster rows, essay and computational outputs; commit personal files through his GitHub account.
+- **Group:** Confirm contributors and dated work, approve principles and license, add links to any final individual projects missing from the snapshot, and confirm the latest main branch before merging.
 
-- Add each task and its owner.
+## Details requiring group confirmation
+
+- Add meeting dates, attendance, specific shared decisions, and contributions omitted from the files, including the December 8 presentation and feedback. Dates elsewhere identify documented work or commits, not necessarily meetings.
+- Confirm Joy's full name, Bob's individual completion/verification and final submission responsibilities, and any other contributors or changed roles.
+- Record who reviewed and approved the collective principles, repository reuse policy, and final submission.
